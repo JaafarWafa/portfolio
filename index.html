@@ -366,11 +366,11 @@ main,footer{position:relative;z-index:1}
       <div class="actions">
         <a class="btn primary" href="#projects">View projects <span class="arr" aria-hidden="true">→</span></a>
         <!-- TODO: add your CV at assets/Wafa_Jaafar_CV.pdf -->
-        <a class="btn dl" href="assets/Wafa_Jaafar_CV.pdf" download>Download CV <span class="arr" aria-hidden="true">↓</span></a>
+        <!-- hidden until the CV is added: <a class="btn dl" href="assets/Wafa_Jaafar_CV.pdf" download>Download CV <span class="arr" aria-hidden="true">↓</span></a> -->
         <div class="socials">
           <a href="https://github.com/JaafarWafa" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
           <!-- TODO: replace with your LinkedIn profile URL -->
-          <a href="https://www.linkedin.com/in/TODO" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+          <!-- hidden until the URL is added: LinkedIn link -->
           <a href="mailto:wafajaafarr@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
         </div>
       </div>
@@ -550,7 +550,7 @@ main,footer{position:relative;z-index:1}
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Problem</h4><p>Prospecting means scraping, scoring, qualifying and writing to leads, mostly by hand.</p>
                 <h4>Approach</h4><ul><li>ML lead scoring model and an LLM layer for lead qualification.</li><li>RAG pipeline for contextual messages and a conversational AI agent.</li><li>FastAPI microservice on PostgreSQL, with n8n automating the full workflow.</li></ul>
-                <h4>Results</h4><p class="todo">TODO: add a measured result (leads processed, time saved, qualification accuracy).</p>
+                <!-- TODO: add a measured result (leads processed, time saved, qualification accuracy). -->
                 <h4>Stack</h4><p>Python, FastAPI, PostgreSQL, RAG, AI agents, n8n</p>
               </div></details>
               <a href="https://github.com/JaafarWafa/prospectai-lead-generation" target="_blank" rel="noopener">Code ↗</a>
@@ -589,7 +589,7 @@ main,footer{position:relative;z-index:1}
             <div class="foot">
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Approach</h4><p>A Supabase backend stores leads and n8n workflows handle collection and follow-up.</p>
-                <h4>Results</h4><p class="todo">TODO: add what the app does in one line and a measured result.</p>
+                <!-- TODO: add what the app does in one line and a measured result. -->
                 <h4>Stack</h4><p>Supabase, n8n, REST APIs</p>
               </div></details>
             </div>
@@ -628,7 +628,7 @@ main,footer{position:relative;z-index:1}
             <div class="foot">
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Approach</h4><p>Parses resumes, extracts skills with an LLM and matches candidates to jobs with embeddings and retrieval in ChromaDB, served through FastAPI.</p>
-                <h4>Results</h4><p class="todo">TODO: add a matching metric if you have one.</p>
+                <!-- TODO: add a matching metric if you have one. -->
                 <h4>Stack</h4><p>Embeddings, LLMs, ChromaDB, FastAPI</p>
               </div></details>
               <a href="https://github.com/JaafarWafa/smart-recruitment-assistant" target="_blank" rel="noopener">Code ↗</a>
@@ -647,7 +647,7 @@ main,footer{position:relative;z-index:1}
             <div class="foot">
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Approach</h4><p>A CRNN text recogniser with a VGG16-BN backbone, a BiLSTM sequence model and CTC loss, designed and trained from scratch in PyTorch.</p>
-                <h4>Results</h4><p class="todo">TODO: add character error rate on the test set.</p>
+                <!-- TODO: add character error rate on the test set. -->
                 <h4>Stack</h4><p>PyTorch, OpenCV, CNN, BiLSTM, CTC</p>
               </div></details>
             </div>
@@ -666,7 +666,7 @@ main,footer{position:relative;z-index:1}
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Problem</h4><p>Social media text in Morocco switches between Darija (in Arabic or Latin script) and French, which hurts standard sentiment models.</p>
                 <h4>Status</h4><p>Research proposal on Darija-French code-switching and sentiment analysis.</p>
-                <p class="todo">TODO: add the method, data and a link to the proposal.</p>
+                <!-- TODO: add the method, data and a link to the proposal. -->
               </div></details>
             </div>
           </div>
@@ -702,7 +702,7 @@ main,footer{position:relative;z-index:1}
             <div class="foot">
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Approach</h4><p>A Spark MLlib model scores streaming bank transactions. Predictions are served through a Flask API and the stack is deployed with Docker.</p>
-                <h4>Results</h4><p class="todo">TODO: add precision and recall on the fraud class.</p>
+                <!-- TODO: add precision and recall on the fraud class. -->
                 <h4>Stack</h4><p>Spark MLlib, Hadoop, Flask, Docker</p>
               </div></details>
             </div>
@@ -824,7 +824,7 @@ main,footer{position:relative;z-index:1}
           <div class="socials">
             <a href="https://github.com/JaafarWafa" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></a>
             <!-- TODO: replace with your LinkedIn profile URL -->
-            <a href="https://www.linkedin.com/in/TODO" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+            <!-- hidden until the URL is added: LinkedIn link -->
           </div>
         </div>
       </div>
