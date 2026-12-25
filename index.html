@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wafa Jaafar · AI Engineer</title>
-<meta name="description" content="Wafa Jaafar, AI engineer in Agadir, Morocco. I build AI agents, RAG systems and NLP pipelines, including for low-resource languages like Moroccan Darija.">
+<meta name="description" content="Wafa Jaafar, AI engineer in Morocco. I build AI agents, RAG systems and NLP pipelines, including for low-resource languages like Moroccan Darija.">
 <meta name="author" content="Wafa Jaafar">
 <!-- TODO: set the final site URL once deployed -->
 <!-- <link rel="canonical" href="https://YOUR-DOMAIN/"> -->
@@ -386,8 +386,8 @@ main,footer{position:relative;z-index:1}
           <h2>Models out of notebooks, <em>into tools people use.</em></h2>
         </div>
         <div class="body reveal">
-          <p>I'm an AI engineer based in Agadir, Morocco, finishing a master's in Data Analytics and AI. I work across the stack: data pipelines, classical ML, deep learning, NLP and LLM systems.</p>
-          <p>I care most about evaluation. I built a B2B prospecting platform and a WhatsApp agent now used by a real estate client, and I benchmark LLM outputs in Moroccan Darija for enterprise projects. Where I have a measured result, the project card shows it.</p>
+          <p>I'm an AI engineer based in Morocco, with a master's in Data Analytics and AI completed in September 2026. I work across the stack: data pipelines, classical ML, deep learning, NLP and LLM systems.</p>
+          <p>I care most about evaluation. I built a B2B prospecting platform and a WhatsApp agent now used by a real estate client, and I have benchmarked LLM outputs in Moroccan Darija for enterprise projects. Where I have a measured result, the project card shows it.</p>
           <ul class="langs" aria-label="Languages">
             <li><b>Arabic</b> native</li>
             <li><b>Moroccan Darija</b> native</li>
@@ -429,15 +429,15 @@ main,footer{position:relative;z-index:1}
             <ul class="chips" aria-label="Stack"><li>Python</li><li>PyTorch</li><li>LLMs</li><li>RAG</li><li>AI Agents</li><li>FastAPI</li><li>n8n</li><li>PostgreSQL</li></ul>
           </div>
         </li>
-        <li class="now reveal">
-          <div class="when"><b>2025 to present</b>Freelance</div>
+        <li class="reveal">
+          <div class="when"><b>2025 to Sep 2026</b>Freelance</div>
           <div class="what">
             <h3>AI Evaluator and QA Linguist</h3>
             <div class="where">Innodata and Alignerr</div>
             <ul>
-              <li>Benchmark multilingual LLMs on Moroccan Darija enterprise prompts, build failure taxonomies and run rubric-based QA.</li>
-              <li>Test text-to-speech models for failures in steerability, mispronunciation and dictation.</li>
-              <li>Evaluate multimodal models and write internal guidelines for other reviewers.</li>
+              <li>Benchmarked multilingual LLMs on Moroccan Darija enterprise prompts, built failure taxonomies and ran rubric-based QA.</li>
+              <li>Tested text-to-speech models for failures in steerability, mispronunciation and dictation.</li>
+              <li>Evaluated multimodal models and wrote internal guidelines for other reviewers.</li>
             </ul>
             <ul class="chips" aria-label="Focus"><li>LLM Evaluation</li><li>Darija</li><li>TTS testing</li><li>Multimodal</li></ul>
           </div>
@@ -484,13 +484,13 @@ main,footer{position:relative;z-index:1}
             <p class="kicker">LLM distillation · RecSys</p>
             <h3>Why This Mix</h3>
             <p class="pi"><b>Problem.</b> Music apps introduce personal picks with generic labels like "Recommended for you".</p>
-            <p class="pi"><b>Impact.</b> A 77M model writes grounded, on-brand carousel captions 4x faster than its 1.5B teacher.</p>
+            <p class="pi"><b>Impact.</b> A 77M model writes grounded, on-brand carousel captions 23x faster than its 1.5B teacher.</p>
             <ul class="tags"><li>PyTorch</li><li>Knowledge distillation</li><li>LoRA</li><li>flan-T5</li><li>Qwen2.5</li></ul>
             <div class="foot">
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Problem</h4><p>Recommendations are personal, but the way apps introduce them is not. The goal was a personal title and description for each carousel, grounded in the listener's signals, cheap enough for millions of users.</p>
                 <h4>Approach</h4><ul><li>Two-tower recommender with side features picks the tracks and builds a fact sheet of why.</li><li>A prompted Qwen2.5-1.5B teacher writes captions. A filter keeps only faithful, personal, on-tone ones.</li><li>Distilled into flan-T5-small (77M, sequence KD) and Qwen2.5-0.5B with LoRA (token KD), with a CE-only ablation.</li></ul>
-                <h4>Results</h4><ul><li>Recommender Recall@20 of 0.042 vs 0.0007 for popularity, about 60x better.</li><li>77M student: 99% tone pass and 0.98 grounding accuracy (chance is 0.10). Teacher: 31% tone pass.</li><li>34 captions/s vs 8 for the teacher on a T4 GPU.</li><li>Honest limit: listening logs are simulated, since no public dataset has skips and contexts.</li></ul>
+                <h4>Results</h4><ul><li>Recommender Recall@20 of 0.042 vs 0.0007 for popularity, about 60x better.</li><li>77M student: 99% tone pass and 0.99 grounding accuracy (chance is 0.10). Teacher: 31% tone pass.</li><li>184 captions/s vs 8 for the teacher on a T4 GPU.</li><li>Honest limit: listening logs are simulated, since no public dataset has skips and contexts.</li></ul>
                 <h4>Stack</h4><p>PyTorch, Hugging Face models, LoRA, BM25, Google Colab</p>
               </div></details>
               <!-- TODO: add the public repo link for Why This Mix -->
@@ -509,7 +509,7 @@ main,footer{position:relative;z-index:1}
             <div class="foot">
               <details class="case"><summary>Case study</summary><div class="case-body">
                 <h4>Problem</h4><p>Customer support spans billing, orders and technical issues. An agent that can issue refunds needs hard limits, not just a careful prompt.</p>
-                <h4>Approach</h4><ul><li>A triage agent hands off to billing, orders and technical agents that act through tools.</li><li>Policy lives in code. Large refunds wait for human approval.</li><li>An eval suite with a prompt injection test runs in GitHub Actions on every change.</li></ul>
+                <h4>Approach</h4><ul><li>A triage agent hands off to billing, orders and technical agents that act through tools.</li><li>Policy lives in code. Large refunds wait for human approval.</li><li>Unit tests run in GitHub Actions on every change. A separate eval suite, run against the real model, includes a prompt injection test.</li></ul>
                 <h4>Results</h4><p>18 of 18 eval conversations pass, including prompt injection.</p>
                 <h4>Stack</h4><p>Python, FastAPI, server-sent events, SQLite, pytest, GitHub Actions, Docker</p>
               </div></details>
@@ -800,8 +800,8 @@ main,footer{position:relative;z-index:1}
       <p class="eyebrow reveal">Education</p>
       <h2 class="reveal">Where I trained</h2>
       <ul class="edu">
-        <li class="reveal"><strong>Master d'Excellence, Data Analytics and AI</strong><span>Université Ibn Zohr, Agadir</span><span class="yr">2024 to 2026</span></li>
-        <li class="reveal"><strong>Licence d'Excellence, Data Analytics and AI</strong><span>Université Ibn Zohr, Agadir</span><span class="yr">2023 to 2024</span></li>
+        <li class="reveal"><strong>Master d'Excellence, Data Analytics and AI</strong><span>Université Ibn Zohr</span><span class="yr">2024 to 2026</span></li>
+        <li class="reveal"><strong>Licence d'Excellence, Data Analytics and AI</strong><span>Université Ibn Zohr</span><span class="yr">2023 to 2024</span></li>
         <li class="reveal"><strong>DUT, AI and Emerging Technologies</strong><span>Université Moulay Ismail, Meknès</span><span class="yr">2021 to 2023</span></li>
       </ul>
     </div>
@@ -833,7 +833,7 @@ main,footer{position:relative;z-index:1}
 </main>
 
 <footer>
-  <div class="wrap"><span>© <span id="year">2026</span> Wafa Jaafar · Agadir, Morocco</span><span>Built by Wafa</span></div>
+  <div class="wrap"><span>© <span id="year">2026</span> Wafa Jaafar · Morocco</span><span>Built by Wafa</span></div>
 </footer>
 
 <a class="icon-btn to-top" id="toTop" href="#top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
